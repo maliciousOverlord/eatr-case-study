@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand colors */
+  --color-primary: #7f13ec;
+  --color-background-light: #f7f6f8;
+  --color-background-dark: #191022;
+
+  /* Typography */
+  --font-display: var(--font-display);
+}
+
+body {
+  @apply bg-background-light text-slate-900 dark:bg-background-dark dark:text-slate-100 antialiased;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
